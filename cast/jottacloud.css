@@ -32,7 +32,7 @@
 }
 
 .background {
-  background: #9C61E8;
+  background: rgba(31, 24, 58, 1);
 }
 .progressBar {
   background-color: #9C61E8;
@@ -657,7 +657,7 @@
 /* ------------------------------------------------- */
 
 .player[state="idle"] .background {
-  background: #9C61E8;
+  background: rgba(31, 24, 58, 1);
 }
 .player[state="idle"] .overlay {
   display: none;
