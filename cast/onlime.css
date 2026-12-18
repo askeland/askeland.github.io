@@ -33,7 +33,6 @@
 
 .background {
   background: #80BB4A;
-  background-image: url("assets/onlime-bg.png");
 }
 .progressBar {
   background-color: #80BB4A;
@@ -225,7 +224,7 @@
 }
 
 .player .preview-mode-artwork {
-  background-image: url("assets/teliacloud.png");
+  background-image: url("assets/onlime.png");
   background-size: cover;
   background-position: bottom;
   background-repeat: no-repeat;
